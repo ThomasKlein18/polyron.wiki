@@ -9,5 +9,5 @@ Stuff we might try, in no particular order
 * try different update mechanisms (e.g. 100 steps for the normal weights, 1 for the coefficients)
 * plot learned functions
 * maybe come up with an entirely different update rule
-
+* store coefficients in data frame during training, to be able to plot development later 
 
